@@ -21,3 +21,8 @@ Cursor
 Successfully tested adding, viewing, completing, and exiting tasks.
 ## Progress Update
 Day 4 completed: Built and tested a Python To-Do List using AI coding assistance.
+## AI Tool Reflection
+- AI tool used: VS Code
+- Task: Helped create a Python To-Do List.
+- Testing: I tested all features manually.
+- Learning: AI tools help beginners understand and write code.
