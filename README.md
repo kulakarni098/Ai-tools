@@ -14,9 +14,6 @@
 - VS Code
 - GitHub
 
-### AI Tool Used
-Cursor
-
 ### Testing
 Successfully tested adding, viewing, completing, and exiting tasks.
 ## Progress Update
