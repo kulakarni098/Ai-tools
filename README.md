@@ -1,23 +1,21 @@
-# Ai-tools
-My day 4 learning project-Future Makers Hub
-Day 4 – AI Coding Tools
 
-Future Makers Hub – 15-Day Tech Streak
+# Day 4 - AI Tools
 
-Topics Learned
+## Project: Python To-Do List
 
-- Cursor AI
+### Features
+1. Add tasks
+2. View tasks
+3. Complete tasks
+4. Exit the program
+
+### Tools Used
+- Python
+- VS Code
 - GitHub
-- GitHub Copilot
-- Git and version control
-- README files
 
-What I Learned
+### AI Tool Used
+Cursor
 
-I learned how AI coding tools help beginners understand and write code. I also learned how to create a GitHub repository and manage project files.
-
-Next Goal
-
-Practice using AI coding tools and build a small Python project.
-
-Learning Journey: Day 4 🚀
+### Testing
+Successfully tested adding, viewing, completing, and exiting tasks.
